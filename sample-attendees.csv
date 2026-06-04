@@ -1,0 +1,4 @@
+first_name,last_name,email,ticket_type,booking_reference,notes
+John,Smith,john@example.com,VIP,VIP001,
+Sarah,Jones,sarah@example.com,General Admission,GA001,
+Alex,Taylor,alex@example.com,Staff,STAFF001,Arrives early

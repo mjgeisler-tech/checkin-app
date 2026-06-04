@@ -1,0 +1,9 @@
+{
+  "name": "Event Check In",
+  "short_name": "Check In",
+  "start_url": "/check-in",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": []
+}
